@@ -17,6 +17,7 @@
   "buffer_font_size": 14,
   "collaboration_panel": {
     "button": false,
+    "default_width": 360,
     "dock": "left",
   },
   "format_on_save": "on",
@@ -26,6 +27,7 @@
     },
   },
   "git_panel": {
+    "default_width": 360,
     "dock": "left",
   },
   "icon_theme": "Material Icon Theme",
@@ -33,9 +35,11 @@
     "show": "always",
   },
   "outline_panel": {
+    "default_width": 360,
     "dock": "left",
   },
   "project_panel": {
+    "default_width": 360,
     "dock": "left",
   },
   "scrollbar": {
