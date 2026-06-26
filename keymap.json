@@ -1,0 +1,12 @@
+/**
+ * Zed keymap
+ * https://zed.dev/docs/key-bindings
+ */
+[
+  {
+    "bindings": {
+      "cmd-t": "workspace::NewFile",
+    },
+    "context": "(Workspace && !Terminal)",
+  },
+]

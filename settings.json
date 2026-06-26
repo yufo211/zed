@@ -1,0 +1,65 @@
+/**
+ * Zed settings
+ * https://zed.dev/docs/reference/all-settings
+ */
+{
+  "agent": {
+    "dock": "right",
+    "enable_feedback": false,
+    "sidebar_side": "right",
+  },
+  "auto_install_extensions": {
+    "material-icon-theme": true,
+    "monokai-pro-ce": true,
+    "solarized": false,
+  },
+  "buffer_font_family": "UDEV Gothic 35NF",
+  "buffer_font_size": 14,
+  "collaboration_panel": {
+    "button": false,
+    "dock": "left",
+  },
+  "format_on_save": "on",
+  "git": {
+    "inline_blame": {
+      "enabled": false,
+    },
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "icon_theme": "Material Icon Theme",
+  "minimap": {
+    "show": "always",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "project_panel": {
+    "dock": "left",
+  },
+  "scrollbar": {
+    "git_diff": false,
+  },
+  "telemetry": {
+    "anthropic_retention": true,
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "theme": {
+    "dark": "Monokai Pro (CE)",
+    "light": "Solarized Light",
+    "mode": "dark",
+  },
+  "title_bar": {
+    "show_sign_in": false,
+  },
+  "toolbar": {
+    "breadcrumbs": true,
+  },
+  "ui_font_family": "Noto Sans JP",
+  "ui_font_size": 16,
+  "ui_font_weight": 500,
+  "use_system_path_prompts": false,
+  "use_system_prompts": false,
+}

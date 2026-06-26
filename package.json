@@ -1,0 +1,12 @@
+{
+  "name": "@yufo211/zed",
+  "version": "1.0.0",
+  "description": "settings of Zed",
+  "scripts": {
+    "lint": "biome check ."
+  },
+  "packageManager": "pnpm@11.9.0",
+  "devDependencies": {
+    "@biomejs/biome": "2.5.1"
+  }
+}
