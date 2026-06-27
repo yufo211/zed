@@ -20,6 +20,7 @@
     "default_width": 360,
     "dock": "left",
   },
+  "confirm_quit": true,
   "format_on_save": "on",
   "git": {
     "inline_blame": {
@@ -42,6 +43,8 @@
     "default_width": 360,
     "dock": "left",
   },
+  "restore_on_file_reopen": false,
+  "restore_on_startup": "launchpad",
   "scrollbar": {
     "git_diff": false,
   },
